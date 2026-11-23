@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercury Project</title>
+<meta name="description" content="The Mercury Project: Mercury, the operating system, and Quicksilver, the browser.">
+<link rel="icon" href="assets/mercury-256.png">
+<script src="assets/site.js"></script>
+<link rel="stylesheet" href="assets/style.css?v=4">
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }</script>
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="#"><img src="assets/trident-light.png" alt="">MERCURY PROJECT</a>
+  <nav><a href="#quicksilver">Quicksilver</a><a href="#mercury">Mercury</a><a href="https://github.com/MercProjects" class="wide">Source</a><a href="https://metallworks.github.io/" class="wide">Metalworks</a></nav>
+</header>
+<div class="hero">
+  <canvas id="hg" aria-label="Liquid mercury. Drag it around, throw it, or tap it to split off a droplet."></canvas>
+  <div class="caption">
+    <div><div class="mono">Mercury Project · by Metalworks</div><h1>One system. One browser.</h1></div>
+    <div class="mono">Drag it. Throw it. Tap to split.</div>
+  </div>
+</div>
+<main class="wrap">
+  <section id="quicksilver">
+    <div class="sechead"><div class="mono">01 / Quicksilver</div><h2>A fast, private browser for Windows, Mac and Linux.</h2></div>
+    <div class="item">
+      <div class="name"><img src="assets/quicksilver-256.png" alt=""><h3>Quicksilver 2.1</h3></div>
+      <div><p>Vertical tabs, private windows, find in page, and blocking of ad and tracking hosts built in. Pick Google, Bing, DuckDuckGo, Brave Search or Ecosia.</p>
+        <ul><li>Windows 10 and 11 · x64</li><li>macOS · Apple silicon and Intel</li><li>Linux · x64 · built into Mercury</li></ul></div>
+      <div class="btns">
+        <a class="btn solid" id="qsmain" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-Setup.exe">Download for Windows</a>
+        <a class="btn" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-Setup.exe">Windows installer</a>
+        <a class="btn" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-Windows-portable.zip">Windows portable</a>
+        <a class="btn" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-macOS-AppleSilicon.dmg">Mac (Apple silicon)</a>
+        <a class="btn" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-macOS-Intel.dmg">Mac (Intel)</a>
+        <a class="btn" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-Linux-x64.tar.gz">Linux</a>
+      </div>
+    </div>
+  </section>
+  <section id="mercury">
+    <div class="sechead"><div class="mono">02 / Mercury</div><h2>Mercury 1 "Trident", a desktop operating system.</h2></div>
+    <div class="item"><div class="name"><img src="assets/mercury-256.png" alt=""><h3>Installs next to Windows</h3></div>
+      <div><p>Mercury Setup puts Mercury on a drive of its own and leaves Windows where it is. Merloader, the boot menu, finds every system on the PC.</p></div>
+      <div class="btns"><a class="btn" href="https://github.com/MercProjects/Mercury">Source</a></div></div>
+    <div class="item"><div class="name"><h3>Setup that retries</h3></div>
+      <div><p>If an install fails, setup starts again on its own, and it tells you when it can't find a drive and why.</p></div><div></div></div>
+    <div class="item"><div class="name"><h3>Quicksilver built in</h3></div>
+      <div><p>The WebKit edition of Quicksilver ships with Mercury, along with Mercury Assistant at the top right.</p></div><div></div></div>
+  </section>
+</main>
+<footer><div class="wrap"><div><a href="https://metallworks.github.io/">Metalworks</a><a href="https://cinnabr.github.io/">Cinnabar</a><a href="https://github.com/MercProjects">Source</a></div><div class="mono">© 2026 Metalworks · not affiliated with Iodine, which does not exist</div></div></footer>
+<script type="module">
+import { mercury } from "./assets/mercury.js?v=5";
+mercury(document.getElementById("hg"), { size: 1.15, home: [1.6, 0.6] });
+const R = "https://github.com/MercProjects/Quicksilver/releases/latest/download/", m = document.getElementById("qsmain"), ua = navigator.userAgent;
+if (/Mac/.test(ua)) { m.textContent = "Download for Mac"; m.href = R + "Quicksilver-macOS-AppleSilicon.dmg"; }
+else if (/Linux/.test(ua) && !/Android/.test(ua)) { m.textContent = "Download for Linux"; m.href = R + "Quicksilver-Linux-x64.tar.gz"; }
+</script>
+</body>
+</html>
