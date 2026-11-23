@@ -9,7 +9,7 @@ const WHAT = {
   cs_ult: "Ultimate tier plus security tools: Nmap, Wireshark, Hashcat, sqlmap and more.",
   edu_pro: "Pro tier for US schools, with school apps. No Steam or games.",
   edu_ult: "Ultimate tier for US schools, with school apps. No Steam or games.",
-  finaledit: "Key for the video editor on Windows, Mac or Linux (downloads coming soon). Free inside Mercury.",
+  finaledit: "Key for the video editor on Windows, Mac or Linux (Linux now, Windows and Mac soon). Free inside Mercury.",
 };
 const ANON = "sb_publishable_dB0JgO6O0hojC2V2i2GV5A_cPYqLJ7G";
 const CASHTAG = "$RamonPascacio";

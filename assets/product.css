@@ -1,0 +1,21 @@
+body.product { overflow-x: hidden; }
+.pbar { position: sticky; top: 10px; z-index: 20; margin: 10px auto 0; max-width: 1000px; display: flex; align-items: center; gap: 14px; padding: 8px 10px 8px 14px; border-radius: 18px; }
+.pbar .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.pbar .brand img { width: 26px; height: 26px; border-radius: 50%; }
+.pbar nav { display: flex; gap: 2px; flex: 1; overflow-x: auto; scrollbar-width: none; }
+.pbar nav a { padding: 6px 8px; border-radius: 10px; font-size: 14px; text-decoration: none; color: var(--dim); white-space: nowrap; }
+.pbar nav a:hover, .pbar nav a[aria-current] { background: rgba(255,255,255,.12); color: var(--ink); }
+.pbar .btn { padding: 6px 12px; }
+.pmain { max-width: 1000px; margin: 18px auto 0; padding: 0 16px; display: grid; gap: 16px; }
+.pcard { border-radius: 22px; padding: 24px 26px; }
+.pcard h2 { margin: 0 0 14px; font-size: 20px; font-weight: 600; }
+.hero .head img { width: 84px; height: 84px; }
+.hero h1 { margin: 0; font-size: 40px; line-height: 1.05; font-weight: 600; letter-spacing: -.02em; }
+.hero h1 small { display: block; color: var(--dim); font-size: 15px; font-weight: 400; margin-top: 6px; letter-spacing: 0; }
+.hero p { font-size: 17px; max-width: 62ch; }
+.guide { margin: 0; padding-left: 22px; } .guide li { margin: 6px 0; }
+.pcard pre { background: rgba(0,0,0,.35); padding: 12px 14px; border-radius: 12px; overflow-x: auto; font-size: 13px; }
+.pcard code { font-size: .92em; }
+.pfoot { max-width: 1000px; margin: 22px auto 40px; padding: 0 16px; font-size: 13px; color: var(--dim); text-align: center; }
+@media (max-width: 700px) { .pbar { margin: 10px 10px 0; flex-wrap: wrap; } .pbar nav { order: 3; flex-basis: 100%; } .hero h1 { font-size: 30px; } .pcard { padding: 18px; } }
+.pmain > * { min-width: 0; } .pcard .ed { display: block; overflow-x: auto; } .pcard .ed td, .pcard .ed th { min-width: 70px; }
