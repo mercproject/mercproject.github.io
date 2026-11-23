@@ -18,7 +18,7 @@ a { color: inherit; text-underline-offset: 3px; }
 .menu .brand img { width: 24px; height: 26px; }
 .menu nav a { text-decoration: none; font-size: 14px; padding: 4px 8px; border-radius: 8px; color: var(--ink); }
 .menu nav a:hover { background: rgba(255,255,255,.14); }
-.clock { padding: 6px 14px 8px; border-radius: 0 0 16px 16px; margin-top: -10px; border-top: 0; min-width: 190px; }
+.clock { position: absolute; left: 50%; top: -10px; transform: translateX(-50%); text-align: center; padding: 6px 14px 8px; border-radius: 0 0 16px 16px; border-top: 0; min-width: 190px; }
 .clock b { display: block; font-size: 28px; line-height: 1.1; font-weight: 600; letter-spacing: -.01em; }
 .clock span { font-size: 12px; color: var(--dim); }
 .tray { display: flex; align-items: center; gap: 10px; padding: 7px 10px 7px 14px; border-radius: 18px; }
@@ -85,7 +85,11 @@ a { color: inherit; text-underline-offset: 3px; }
 .w-credits { grid-column: 3 / span 8; }
 footer { text-align: center; padding: 30px 20px 50px; font-size: 13px; color: var(--dim); text-shadow: 0 1px 10px rgba(0,0,0,.6); }
 footer a { margin: 0 10px; }
+footer .mw { display: inline-flex; align-items: center; gap: 6px; vertical-align: middle; }
+footer .mw img { width: 22px; height: 22px; object-fit: contain; }
 
+@media (max-width: 1499px) { .menu nav a.wide { display: none; } }
+@media (max-width: 1239px) { .clock { display: none; } }
 @media (max-width: 1000px) {
   .clock, .tray .used { display: none; }
   .desk { padding-right: 24px; } .desk > .win { grid-column: 1 / -1; margin-top: 0; }
