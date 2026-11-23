@@ -4,31 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mercury Project</title>
-<meta name="description" content="The Mercury Project: Mercury, the operating system, and Quicksilver, the browser.">
+<meta name="description" content="The Mercury Project: Mercury, the operating system; Quicksilver, the browser; and Cinnabar, the office suite.">
 <link rel="icon" href="assets/mercury-256.png">
 <script src="assets/site.js"></script>
-<link rel="stylesheet" href="assets/style.css?v=4">
-<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }</script>
+<link rel="stylesheet" href="assets/style.css?v=6">
 </head>
 <body>
-<header class="top">
-  <a class="mark" href="#"><img src="assets/trident-light.png" alt="">MERCURY PROJECT</a>
-  <nav><a href="#quicksilver">Quicksilver</a><a href="#mercury">Mercury</a><a href="#credits" class="wide">Credits</a><a href="https://github.com/MercProjects" class="wide">Source</a><a href="https://metallworks.github.io/" class="wide">Metalworks</a></nav>
-</header>
-<div class="hero">
-  <canvas id="hg" aria-label="Liquid mercury. Drag it around, throw it, or tap it to split off a droplet."></canvas>
-  <div class="caption">
-    <div><div class="mono">Mercury Project · by Metalworks</div><h1>One system. One browser.</h1></div>
-    <div class="mono">Drag it. Throw it. Tap to split.</div>
+<div class="bars">
+  <div class="menu glass">
+    <a class="brand" href="#top"><img src="assets/trident-light.png" alt="">Mercury Project</a>
+    <nav><a href="#quicksilver">Quicksilver</a><a href="#mercury">Mercury</a><a href="#cinnabar">Cinnabar</a><a href="#credits" class="wide">Credits</a><a href="https://github.com/MercProjects" class="wide">Source</a></nav>
+  </div>
+  <div class="clock glass" aria-hidden="true"><b id="time">0:00</b><span id="date"></span></div>
+  <div class="tray glass">
+    <div class="used"><b>0 B Iodine</b>installed, ever</div>
+    <label class="ask"><img src="assets/trident-light.png" alt=""><input id="ask" placeholder="Mercury Assistant" autocomplete="off" aria-label="Ask Mercury Assistant"><div class="reply glass" id="reply" role="status"></div></label>
   </div>
 </div>
-<main class="wrap">
-  <section id="quicksilver">
-    <div class="sechead"><div class="mono">01 / Quicksilver</div><h2>A fast, private browser for Windows, Mac and Linux.</h2></div>
-    <div class="item">
-      <div class="name"><img src="assets/quicksilver-256.png" alt=""><h3>Quicksilver 2.1</h3></div>
-      <div><p>Vertical tabs, private windows, find in page, and blocking of ad and tracking hosts built in. Pick Google, Bing, DuckDuckGo, Brave Search or Ecosia. In development since 2022, which in browser years makes it a senior citizen with excellent reflexes.</p>
-        <ul><li>Windows 10 and 11 · x64</li><li>macOS · Apple silicon and Intel</li><li>Linux · x64 · built into Mercury</li></ul></div>
+
+<nav class="dock glass" aria-label="Windows">
+  <a href="#quicksilver" data-w="quicksilver" title="Quicksilver"><img src="assets/quicksilver-256.png" alt="Quicksilver"></a>
+  <a href="#mercury" data-w="mercury" title="Mercury"><img src="assets/mercury-256.png" alt="Mercury"></a>
+  <a href="#cinnabar" data-w="cinnabar" title="Cinnabar"><img src="assets/mark.png" alt="Cinnabar"></a>
+  <a href="#notes" data-w="notes" title="notes.txt"><img src="assets/trident-light.png" alt="notes.txt" style="width:24px;height:26px"></a>
+</nav>
+
+<main class="desk" id="top">
+  <div class="hello">
+    <div class="tag">Mercury Project · by Metalworks · since 2022</div>
+    <h1>One system.<br>One browser.<br>One suite.</h1>
+    <p>Mercury, Quicksilver and Cinnabar. Drag the windows around; nobody will stop you.</p>
+  </div>
+
+  <section class="win glass w-qs" id="quicksilver">
+    <div class="bar"><button data-a="close" aria-label="Close">✕</button><button data-a="min" aria-label="Minimize">⌄</button><button data-a="max" aria-label="Restore">⌃</button><div class="t">Quicksilver — Download</div></div>
+    <div class="body">
+      <div class="head"><img src="assets/quicksilver-256.png" alt=""><h2>Quicksilver 2.1<small>A fast, private browser. In development since 2022.</small></h2></div>
+      <p>Vertical tabs, private windows, find in page, and blocking of ad and tracking hosts built in. Pick Google, Bing, DuckDuckGo, Brave Search or Ecosia. Old enough to be in middle school, fast enough to skip a grade.</p>
+      <ul class="chips"><li>Windows 10 and 11 · x64</li><li>macOS · Apple silicon and Intel</li><li>Linux · x64</li><li>Built into Mercury</li></ul>
       <div class="btns">
         <a class="btn solid" id="qsmain" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-Setup.exe">Download for Windows</a>
         <a class="btn" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-Setup.exe">Windows installer</a>
@@ -39,35 +52,115 @@
       </div>
     </div>
   </section>
-  <section id="mercury">
-    <div class="sechead"><div class="mono">02 / Mercury</div><h2>Mercury 1 "Trident", a desktop operating system.</h2></div>
-    <div class="item"><div class="name"><img src="assets/mercury-256.png" alt=""><h3>Installs next to Windows</h3></div>
-      <div><p>Mercury Setup puts Mercury on a drive of its own and leaves Windows where it is. Merloader, the boot menu, finds every system on the PC.</p></div>
-      <div class="btns"><a class="btn" href="https://github.com/MercProjects/Mercury">Source</a></div></div>
-    <div class="item"><div class="name"><h3>Setup that retries</h3></div>
-      <div><p>If an install fails, setup starts again on its own, and it tells you when it can't find a drive and why.</p></div><div></div></div>
-    <div class="item"><div class="name"><h3>Quicksilver built in</h3></div>
-      <div><p>The WebKit edition of Quicksilver ships with Mercury, along with Mercury Assistant at the top right.</p></div><div></div></div>
+
+  <section class="win glass w-hg" id="mercury" style="animation-delay:.08s">
+    <div class="bar"><button data-a="close" aria-label="Close">✕</button><button data-a="min" aria-label="Minimize">⌄</button><button data-a="max" aria-label="Restore">⌃</button><div class="t">About Mercury</div></div>
+    <div class="body">
+      <div class="head"><img src="assets/mercury-256.png" alt=""><h2>Mercury 1<small>"Trident", a desktop operating system</small></h2></div>
+      <p>Mercury Setup puts Mercury on a drive of its own and leaves Windows where it is. Merloader, the boot menu, finds every system on the PC.</p>
+      <p>If an install fails, setup starts again on its own, and it tells you when it can't find a drive and why. Quicksilver and Mercury Assistant come built in.</p>
+      <p>You are looking at it right now, sort of.</p>
+      <div class="btns"><a class="btn" href="https://github.com/MercProjects/Mercury">Source</a></div>
+    </div>
   </section>
-  <section id="credits">
-    <div class="sechead"><div class="mono">03 / Credits</div><h2>The people responsible.</h2></div>
-    <div class="item"><div class="name"><h3>ray8</h3></div>
-      <div><p>Founder. Started Quicksilver in 2022, then kept adding things until it needed an operating system to live in. Also the Mercury OS V2 design and the background photograph.</p></div><div class="mono">Founder</div></div>
-    <div class="item"><div class="name"><h3>Claudiadius Opus</h3></div>
-      <div><p>Head Developer. Has never once said "it works on my machine", mostly because it does not have one.</p></div><div class="mono">Head Developer</div></div>
-    <div class="item"><div class="name"><h3>Fableian Cinco</h3></div>
-      <div><p>Quality Tester. If something is broken, Fableian has already seen it and decided it was a feature.</p></div><div class="mono">Quality Tester</div></div>
-    <div class="item"><div class="name"><h3>Built with</h3></div>
-      <div><p>These pages and the liquid metal are written from scratch. 3D rendering by <a href="https://threejs.org/">three.js</a> (MIT License). Quicksilver for Windows and Mac runs on <a href="https://www.electronjs.org/">Electron</a> (MIT License); the Mercury edition runs on WebKitGTK (LGPL).</p></div><div></div></div>
+
+  <section class="win glass w-cb" id="cinnabar" style="animation-delay:.16s">
+    <div class="bar"><button data-a="close" aria-label="Close">✕</button><button data-a="min" aria-label="Minimize">⌄</button><button data-a="max" aria-label="Restore">⌃</button><div class="t">Cinnabar</div></div>
+    <div class="body">
+      <div class="head"><img src="assets/mark.png" alt=""><h2>Cinnabar<small>The office suite, the classroom and the music, in the browser</small></h2></div>
+      <p>Docs, Sheets, Slides, Forms, Drive, Mail, Chat, Meet, Calendar, Keep, Tasks, Classroom and Forums, all in one place and signed in once. Everything a school or an office runs on, minus the meeting that could have been an email.</p>
+      <ul class="chips"><li>Docs</li><li>Sheets</li><li>Slides</li><li>Forms</li><li>Drive</li><li>Mail</li><li>Chat</li><li>Meet</li><li>Calendar</li><li>Classroom</li><li>Forums</li><li>Keep</li><li>Tasks</li></ul>
+      <div class="btns"><a class="btn solid" href="https://cinnabr.github.io/">Open Cinnabar</a></div>
+      <div class="sub">Apps</div>
+      <div class="apps">
+        <div class="app"><b>Cinnabar</b><span>The whole suite in its own window.</span>
+          <div class="btns"><a class="btn" href="https://github.com/cinnabr/cinnabr.github.io/releases/latest/download/Cinnabar.exe">Windows</a><a class="btn" href="https://github.com/cinnabr/cinnabr.github.io/releases/latest/download/Cinnabar.dmg">Mac</a></div></div>
+        <div class="app"><b>EarCandy</b><span>Music: liked songs, playlists, artists.</span>
+          <div class="btns"><a class="btn" href="https://cinnabr.github.io/earcandy/">Web</a><a class="btn" href="https://github.com/cinnabr/cinnabr.github.io/releases/latest/download/EarCandy.exe">Windows</a><a class="btn" href="https://github.com/cinnabr/cinnabr.github.io/releases/latest/download/EarCandy.dmg">Mac</a></div></div>
+        <div class="app"><b>EyeCandy</b><span>Videos: subscriptions, channels, your library.</span>
+          <div class="btns"><a class="btn" href="https://cinnabr.github.io/eyecandy/">Web</a><a class="btn" href="https://github.com/cinnabr/cinnabr.github.io/releases/latest/download/EyeCandy.exe">Windows</a><a class="btn" href="https://github.com/cinnabr/cinnabr.github.io/releases/latest/download/EyeCandy.dmg">Mac</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="win glass w-notes" id="notes" style="animation-delay:.24s">
+    <div class="bar"><button data-a="close" aria-label="Close">✕</button><button data-a="min" aria-label="Minimize">⌄</button><button data-a="max" aria-label="Restore">⌃</button><div class="t">notes.txt</div></div>
+    <div class="body notes">
+      <p class="loud">WE DID NOT MAKE IODINE. STOP ASKING.</p>
+      <p>- Quicksilver started in 2022. The theme was "metals". It is still "metals".</p>
+      <p>- Mercury, Quicksilver and Cinnabar are the same element. Branding budget: one element.</p>
+      <p>- The windows on this page can be dragged. They cannot be thrown. Fableian checked.</p>
+      <p>- Roadmap: more.</p>
+    </div>
+  </section>
+
+  <section class="win glass w-credits" id="credits" style="animation-delay:.32s">
+    <div class="bar"><button data-a="close" aria-label="Close">✕</button><button data-a="min" aria-label="Minimize">⌄</button><button data-a="max" aria-label="Restore">⌃</button><div class="t">Credits</div></div>
+    <div class="body">
+      <div class="people">
+        <div class="person"><i>r8</i><div><b>ray8 · Founder</b><span>Started Quicksilver in 2022, then kept adding things until it needed an operating system and an office suite to live in. Also the Mercury OS V2 design.</span></div></div>
+        <div class="person"><i>CO</i><div><b>Claudiadius Opus · Head Developer</b><span>Has never once said "it works on my machine", mostly because it does not have one.</span></div></div>
+        <div class="person"><i>FC</i><div><b>Fableian Cinco · Quality Tester</b><span>If something is broken, Fableian has already seen it and decided it was a feature.</span></div></div>
+      </div>
+      <div class="sub">Built with</div>
+      <p>These pages are written from scratch. Quicksilver for Windows and Mac runs on <a href="https://www.electronjs.org/">Electron</a> (MIT License); the Mercury edition runs on WebKitGTK (LGPL). Background photograph from a free stock image site whose name has been lost to history; if it is yours, say hi.</p>
+    </div>
   </section>
 </main>
-<footer><div class="wrap"><div><a href="https://metallworks.github.io/">Metalworks</a><a href="https://cinnabr.github.io/">Cinnabar</a><a href="https://github.com/MercProjects">Source</a></div><div class="mono">© 2022–2026 Metalworks · not affiliated with Iodine, which does not exist</div></div></footer>
-<script type="module">
-import { mercury } from "./assets/mercury.js?v=5";
-mercury(document.getElementById("hg"), { size: 1.15, home: [1.6, 0.6] });
+
+<footer><a href="https://metallworks.github.io/">Metalworks</a><a href="https://cinnabr.github.io/">Cinnabar</a><a href="https://github.com/MercProjects">Source</a><br>© 2022–2026 Metalworks · not affiliated with Iodine, which does not exist</footer>
+
+<script>
 const R = "https://github.com/MercProjects/Quicksilver/releases/latest/download/", m = document.getElementById("qsmain"), ua = navigator.userAgent;
 if (/Mac/.test(ua)) { m.textContent = "Download for Mac"; m.href = R + "Quicksilver-macOS-AppleSilicon.dmg"; }
 else if (/Linux/.test(ua) && !/Android/.test(ua)) { m.textContent = "Download for Linux"; m.href = R + "Quicksilver-Linux-x64.tar.gz"; }
+
+const nth = d => d + (d % 10 === 1 && d !== 11 ? "st" : d % 10 === 2 && d !== 12 ? "nd" : d % 10 === 3 && d !== 13 ? "rd" : "th");
+function tick() {
+  const n = new Date();
+  document.getElementById("time").textContent = n.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }).replace(/\s?[AP]M/i, "");
+  document.getElementById("date").innerHTML = n.toLocaleDateString("en-US", { month: "long" }) + " " + nth(n.getDate()).replace(/(\d+)(\w+)/, "$1<sup>$2</sup>") + ", " + n.getFullYear();
+}
+tick(); setInterval(tick, 10000);
+
+const dock = id => document.querySelector(`.dock a[data-w="${id}"]`);
+document.querySelectorAll(".win").forEach(w => {
+  const bar = w.querySelector(".bar");
+  w.querySelector('[data-a="close"]').onclick = () => { w.classList.add("closed"); dock(w.id)?.classList.add("off"); };
+  w.querySelector('[data-a="min"]').onclick = () => w.classList.add("min");
+  w.querySelector('[data-a="max"]').onclick = () => { w.classList.remove("min"); w.style.translate = ""; };
+  let sx, sy, ox = 0, oy = 0;
+  bar.addEventListener("pointerdown", e => {
+    if (e.target.closest("button") || innerWidth <= 1000) return;
+    [ox, oy] = (w.style.translate || "0px 0px").split(" ").map(parseFloat);
+    oy = oy || 0; sx = e.clientX; sy = e.clientY;
+    w.classList.add("dragging"); bar.setPointerCapture(e.pointerId);
+  });
+  bar.addEventListener("pointermove", e => { if (w.classList.contains("dragging")) w.style.translate = `${ox + e.clientX - sx}px ${oy + e.clientY - sy}px`; });
+  const end = () => w.classList.remove("dragging");
+  bar.addEventListener("pointerup", end); bar.addEventListener("pointercancel", end);
+  bar.addEventListener("dblclick", () => w.classList.toggle("min"));
+});
+document.querySelectorAll(".dock a").forEach(a => a.addEventListener("click", () => {
+  const w = document.getElementById(a.dataset.w); w.classList.remove("closed", "min"); a.classList.remove("off");
+}));
+
+const answers = [
+  [/iodine/i, "We did not make Iodine. Iodine does not exist. Please stop asking."],
+  [/quick|browser|download/i, "Quicksilver is on Windows, Mac and Linux. Taking you there.", "quicksilver"],
+  [/cinnabar|docs|sheets|slides|class|mail|music|ear|eye|video/i, "That's Cinnabar. Opening it up.", "cinnabar"],
+  [/mercury|os|install|linux|windows/i, "Mercury installs next to Windows. Taking you there.", "mercury"],
+  [/who|team|credit|ray|claud|fable/i, "Three people. One of them is real.", "credits"],
+  [/^(hi|hey|hello|yo)\b/i, "Hello. I am Mercury Assistant. I know about four things."],
+];
+const ask = document.getElementById("ask"), reply = document.getElementById("reply");
+ask.addEventListener("keydown", e => {
+  if (e.key !== "Enter" || !ask.value.trim()) return;
+  const hit = answers.find(([r]) => r.test(ask.value)) || [, "I don't know that yet. Fableian Cinco has been notified and is ignoring it."];
+  reply.textContent = hit[1]; reply.classList.add("on"); ask.value = "";
+  if (hit[2]) { const w = document.getElementById(hit[2]); w.classList.remove("closed", "min"); dock(hit[2])?.classList.remove("off"); w.scrollIntoView({ behavior: "smooth", block: "start" }); }
+  clearTimeout(ask.t); ask.t = setTimeout(() => reply.classList.remove("on"), 4500);
+});
 </script>
 </body>
 </html>
