@@ -13,7 +13,7 @@
 <body>
 <header class="top">
   <a class="mark" href="#"><img src="assets/trident-light.png" alt="">MERCURY PROJECT</a>
-  <nav><a href="#quicksilver">Quicksilver</a><a href="#mercury">Mercury</a><a href="https://github.com/MercProjects" class="wide">Source</a><a href="https://metallworks.github.io/" class="wide">Metalworks</a></nav>
+  <nav><a href="#quicksilver">Quicksilver</a><a href="#mercury">Mercury</a><a href="#credits" class="wide">Credits</a><a href="https://github.com/MercProjects" class="wide">Source</a><a href="https://metallworks.github.io/" class="wide">Metalworks</a></nav>
 </header>
 <div class="hero">
   <canvas id="hg" aria-label="Liquid mercury. Drag it around, throw it, or tap it to split off a droplet."></canvas>
@@ -27,7 +27,7 @@
     <div class="sechead"><div class="mono">01 / Quicksilver</div><h2>A fast, private browser for Windows, Mac and Linux.</h2></div>
     <div class="item">
       <div class="name"><img src="assets/quicksilver-256.png" alt=""><h3>Quicksilver 2.1</h3></div>
-      <div><p>Vertical tabs, private windows, find in page, and blocking of ad and tracking hosts built in. Pick Google, Bing, DuckDuckGo, Brave Search or Ecosia.</p>
+      <div><p>Vertical tabs, private windows, find in page, and blocking of ad and tracking hosts built in. Pick Google, Bing, DuckDuckGo, Brave Search or Ecosia. In development since 2022, which in browser years makes it a senior citizen with excellent reflexes.</p>
         <ul><li>Windows 10 and 11 · x64</li><li>macOS · Apple silicon and Intel</li><li>Linux · x64 · built into Mercury</li></ul></div>
       <div class="btns">
         <a class="btn solid" id="qsmain" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-Setup.exe">Download for Windows</a>
@@ -49,8 +49,19 @@
     <div class="item"><div class="name"><h3>Quicksilver built in</h3></div>
       <div><p>The WebKit edition of Quicksilver ships with Mercury, along with Mercury Assistant at the top right.</p></div><div></div></div>
   </section>
+  <section id="credits">
+    <div class="sechead"><div class="mono">03 / Credits</div><h2>The people responsible.</h2></div>
+    <div class="item"><div class="name"><h3>ray8</h3></div>
+      <div><p>Founder. Started Quicksilver in 2022, then kept adding things until it needed an operating system to live in. Also the Mercury OS V2 design and the background photograph.</p></div><div class="mono">Founder</div></div>
+    <div class="item"><div class="name"><h3>Claudiadius Opus</h3></div>
+      <div><p>Head Developer. Has never once said "it works on my machine", mostly because it does not have one.</p></div><div class="mono">Head Developer</div></div>
+    <div class="item"><div class="name"><h3>Fableian Cinco</h3></div>
+      <div><p>Quality Tester. If something is broken, Fableian has already seen it and decided it was a feature.</p></div><div class="mono">Quality Tester</div></div>
+    <div class="item"><div class="name"><h3>Built with</h3></div>
+      <div><p>These pages and the liquid metal are written from scratch. 3D rendering by <a href="https://threejs.org/">three.js</a> (MIT License). Quicksilver for Windows and Mac runs on <a href="https://www.electronjs.org/">Electron</a> (MIT License); the Mercury edition runs on WebKitGTK (LGPL).</p></div><div></div></div>
+  </section>
 </main>
-<footer><div class="wrap"><div><a href="https://metallworks.github.io/">Metalworks</a><a href="https://cinnabr.github.io/">Cinnabar</a><a href="https://github.com/MercProjects">Source</a></div><div class="mono">© 2026 Metalworks · not affiliated with Iodine, which does not exist</div></div></footer>
+<footer><div class="wrap"><div><a href="https://metallworks.github.io/">Metalworks</a><a href="https://cinnabr.github.io/">Cinnabar</a><a href="https://github.com/MercProjects">Source</a></div><div class="mono">© 2022–2026 Metalworks · not affiliated with Iodine, which does not exist</div></div></footer>
 <script type="module">
 import { mercury } from "./assets/mercury.js?v=5";
 mercury(document.getElementById("hg"), { size: 1.15, home: [1.6, 0.6] });
