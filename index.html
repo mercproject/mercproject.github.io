@@ -52,8 +52,8 @@
       </div>
       <div class="sub">Phones and tablets</div>
       <div class="btns">
-        <a class="btn" href="https://github.com/MercProjects/Mobile/releases/latest/download/Quicksilver-iOS.ipa">iPhone and iPad (.ipa)</a>
-        <a class="btn" href="https://github.com/MercProjects/Mobile/releases/latest/download/Quicksilver-Android.apk">Android (.apk)</a>
+        <a class="btn" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-iOS.ipa">iPhone and iPad (.ipa)</a>
+        <a class="btn" href="https://github.com/MercProjects/Quicksilver/releases/latest/download/Quicksilver-Android.apk">Android (.apk)</a>
       </div>
     </div>
   </section>
@@ -117,7 +117,9 @@
 
 <script>
 const R = "https://github.com/MercProjects/Quicksilver/releases/latest/download/", m = document.getElementById("qsmain"), ua = navigator.userAgent;
-if (/Mac/.test(ua)) { m.textContent = "Download for Mac"; m.href = R + "Quicksilver-macOS-AppleSilicon.dmg"; }
+if (/iPhone|iPad|iPod/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1)) { m.textContent = "Download for iPhone"; m.href = R + "Quicksilver-iOS.ipa"; }
+else if (/Android/.test(ua)) { m.textContent = "Download for Android"; m.href = R + "Quicksilver-Android.apk"; }
+else if (/Mac/.test(ua)) { m.textContent = "Download for Mac"; m.href = R + "Quicksilver-macOS-AppleSilicon.dmg"; }
 else if (/Linux/.test(ua) && !/Android/.test(ua)) { m.textContent = "Download for Linux"; m.href = R + "Quicksilver-Linux-x64.tar.gz"; }
 
 const nth = d => d + (d % 10 === 1 && d !== 11 ? "st" : d % 10 === 2 && d !== 12 ? "nd" : d % 10 === 3 && d !== 13 ? "rd" : "th");
