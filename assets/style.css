@@ -15,7 +15,7 @@ a { color: inherit; text-underline-offset: 3px; }
 .bars > * { pointer-events: auto; }
 .menu { display: flex; align-items: center; gap: 4px; padding: 8px 16px 8px 12px; border-radius: 18px; }
 .menu .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; text-decoration: none; margin-right: 10px; white-space: nowrap; }
-.menu .brand img { width: 24px; height: 26px; }
+.menu .brand img { width: 26px; height: 26px; border-radius: 50%; }
 .menu nav a { text-decoration: none; font-size: 14px; padding: 4px 8px; border-radius: 8px; color: var(--ink); }
 .menu nav a:hover { background: rgba(255,255,255,.14); }
 .clock { position: absolute; left: 50%; top: -10px; transform: translateX(-50%); text-align: center; padding: 6px 14px 8px; border-radius: 0 0 16px 16px; border-top: 0; min-width: 190px; }
@@ -107,3 +107,10 @@ footer .mw img { width: 22px; height: 22px; object-fit: contain; }
   .body { padding: 20px 18px 22px; } .head h2 { font-size: 26px; } .bar .t { margin-right: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .win { animation: none; } html { scroll-behavior: auto; } }
+.more { margin: 10px 0; padding: 10px 14px; border-radius: 14px; background: rgba(0,0,0,.18); border: 1px solid rgba(255,255,255,.12); }
+.more summary { cursor: pointer; font-weight: 600; }
+.more ul { margin: 6px 0; padding-left: 18px; font-size: 14px; }
+.ed { width: 100%; border-collapse: collapse; font-size: 13px; margin: 4px 0 8px; }
+.ed th, .ed td { text-align: left; padding: 5px 6px; border-bottom: 1px solid rgba(255,255,255,.1); vertical-align: top; }
+.ed th { color: var(--faint); font-weight: 600; }
+.fine { font-size: 12px; color: var(--dim); }

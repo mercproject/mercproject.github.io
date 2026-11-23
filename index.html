@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mercury Project</title>
 <meta name="description" content="The Mercury Project: Mercury, the operating system; Quicksilver, the browser; and Cinnabar, the office suite.">
-<link rel="icon" href="assets/mercury-256.png">
+<link rel="icon" href="assets/mercury-project-128.png">
 <script src="assets/site.js"></script>
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
 <div class="bars">
   <div class="menu glass">
-    <a class="brand" href="#top"><img src="assets/trident-light.png" alt="">Mercury Project</a>
+    <a class="brand" href="#top"><img src="assets/mercury-project-128.png" alt="">Mercury Project</a>
     <nav><a href="#quicksilver">Quicksilver</a><a href="#mercury">Mercury</a><a href="#cinnabar">Cinnabar</a><a href="shop.html">Shop</a><a href="#credits" class="wide">Credits</a><a href="https://github.com/MercProjects" class="wide">Source</a></nav>
   </div>
   <div class="clock glass" aria-hidden="true"><b id="time">0:00</b><span id="date"></span></div>
@@ -65,7 +65,47 @@
       <p>Mercury Setup puts Mercury on a drive of its own and leaves Windows where it is. Merloader, the boot menu, finds every system on the PC.</p>
       <p>If an install fails, setup starts again on its own, and it tells you when it can't find a drive and why. Quicksilver and Mercury Assistant come built in.</p>
       <p>You are looking at it right now, sort of.</p>
-      <div class="btns"><a class="btn" href="https://github.com/MercProjects/Mercury">Source</a></div>
+      <details class="more"><summary>Editions and keys: what each one gets</summary>
+        <p>A key picks the edition. Type it in Mercury Setup or later in Settings &gt; Activation. Keys from the <a href="shop.html">shop</a> work right away and activate one PC. Home is free and needs no key.</p>
+        <div class="sub">Tiers</div>
+        <table class="ed">
+          <tr><th></th><th>Home</th><th>Pro</th><th>Ultimate</th></tr>
+          <tr><td>Virtual desktops</td><td>3</td><td>6</td><td>9</td></tr>
+          <tr><td>Excursion (compressed memory)</td><td>your RAM's size again, in a quarter of it (lz4)</td><td>2x your RAM, in half of it (zstd)</td><td>3x your RAM, in 60% of it (zstd)</td></tr>
+          <tr><td>Mercury Assistant model</td><td>Lite</td><td>Normal</td><td>Max</td></tr>
+          <tr><td>Screen recording</td><td>-</td><td>yes</td><td>yes</td></tr>
+          <tr><td>App sandbox</td><td>-</td><td>yes</td><td>yes, also offline</td></tr>
+          <tr><td>Instant Replay</td><td>-</td><td>-</td><td>yes</td></tr>
+          <tr><td>Installed for you</td><td>-</td><td>SSH, Git, Podman, virt-manager</td><td>Pro's, plus OBS, GIMP, LibreOffice, GameMode, MangoHud</td></tr>
+        </table>
+        <div class="sub">Editions</div>
+        <table class="ed">
+          <tr><th>Edition</th><th>Tier</th><th>Price</th><th>Made for</th></tr>
+          <tr><td>Mercury 1 Home</td><td>Home</td><td>free</td><td>Everyone</td></tr>
+          <tr><td>Mercury 1 Pro</td><td>Pro</td><td>$20</td><td>Everyone</td></tr>
+          <tr><td>Mercury 1 Ultimate</td><td>Ultimate</td><td>$100</td><td>Everyone</td></tr>
+          <tr><td>Pro. but MORE Pro</td><td>Pro</td><td>$30</td><td>Developers: adds build-essential, CMake, GDB, Valgrind, python3-venv</td></tr>
+          <tr><td>Ult. For Pros</td><td>Ultimate</td><td>$120</td><td>Developers: Ultimate plus the same dev tools</td></tr>
+          <tr><td>Pro. For CS</td><td>Pro</td><td>$25</td><td>Cybersecurity: adds Nmap, Wireshark, tcpdump, John, Hashcat, Aircrack-ng, sqlmap, Lynis</td></tr>
+          <tr><td>Ult. For CS</td><td>Ultimate</td><td>$110</td><td>Cybersecurity: Ultimate plus the same tools</td></tr>
+          <tr><td>Pro. For Education</td><td>Pro</td><td>$15</td><td>Schools: adds LibreOffice, GCompris, Kalzium, Stellarium, GeoGebra. Needs a real US school district. Steam and games can't be installed</td></tr>
+          <tr><td>Ult. For Education</td><td>Ultimate</td><td>$80</td><td>Schools: Ultimate plus the same apps and the same rules</td></tr>
+        </table>
+        <p class="fine">Developer, Cybersecurity and Education also come in a free Home version. A key can't move a PC down a tier. Upgrading from Pro to Ultimate just takes the new key.</p>
+      </details>
+      <details class="more"><summary>Final Edit Ultimate: the video editor</summary>
+        <p>Final Edit Ultimate comes free with every Mercury edition. On Windows, Mac and other Linux systems it's $10 for a key from the <a href="shop.html">shop</a>.</p>
+        <ul>
+          <li>Media bin, two video tracks and two audio tracks</li>
+          <li>Move, trim and split clips on the timeline, with crossfades</li>
+          <li>Titles, plus colour and volume for each clip</li>
+          <li>Undo, saved projects (.fep)</li>
+          <li>Export to MP4 (H.264), ProRes or WebM</li>
+        </ul>
+        <p><b>Start:</b> Import your clips, drag them onto V1 and A1, trim the ends, add a title, then Export.</p>
+        <p class="fine">Built on the MLT engine. The key activates Final Edit on one computer. Windows, Mac and Linux downloads are coming soon.</p>
+      </details>
+      <div class="btns"><a class="btn solid" href="shop.html">Buy a key</a><a class="btn" href="https://github.com/MercProjects/Mercury">Source</a></div>
     </div>
   </section>
 

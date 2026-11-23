@@ -1,5 +1,16 @@
 "use strict";
 const API = "https://ncjpqruadnkcgaenjemb.supabase.co/rest/v1/";
+const WHAT = {
+  pro: "Pro tier: 6 desktops, screen recording, app sandbox, SSH, Git, Podman, virt-manager.",
+  ultimate: "Ultimate tier: 9 desktops, Instant Replay, offline sandbox, OBS, GIMP, LibreOffice.",
+  pros_pro: "Pro tier plus developer tools: build-essential, CMake, GDB, Valgrind.",
+  pros_ult: "Ultimate tier plus developer tools: build-essential, CMake, GDB, Valgrind.",
+  cs_pro: "Pro tier plus security tools: Nmap, Wireshark, Hashcat, sqlmap and more.",
+  cs_ult: "Ultimate tier plus security tools: Nmap, Wireshark, Hashcat, sqlmap and more.",
+  edu_pro: "Pro tier for US schools, with school apps. No Steam or games.",
+  edu_ult: "Ultimate tier for US schools, with school apps. No Steam or games.",
+  finaledit: "Key for the video editor on Windows, Mac or Linux (downloads coming soon). Free inside Mercury.",
+};
 const ANON = "sb_publishable_dB0JgO6O0hojC2V2i2GV5A_cPYqLJ7G";
 const CASHTAG = "$RamonPascacio";
 const $ = (id) => document.getElementById(id);
@@ -31,6 +42,7 @@ async function loadProducts() {
     box.append(el("div", { className: "app" },
       el("b", { textContent: p.name }),
       el("span", { textContent: p.price_cents == null ? "Price coming soon" : money(p.price_cents) }),
+      el("small", { className: "what", textContent: WHAT[p.sku] || "" }),
       forSale ? el("div", { className: "qty" }, el("button", { textContent: "−", ariaLabel: "One fewer", onclick: () => change(-1) }), n, el("button", { textContent: "+", ariaLabel: "One more", onclick: () => change(1) })) : ""));
   }
   for (const k of Object.keys(cart)) if (!products.some((p) => p.sku === k && p.price_cents != null)) delete cart[k];
@@ -90,7 +102,7 @@ async function showOrder(id, token) {
     const allBtn = el("button", { className: "btn solid", textContent: "Copy all keys", onclick: (e) => copy(all, e.target) });
     box.append(el("p", { textContent: "Paid. Thank you! Order " + s.code + "." }));
     for (const k of s.keys) box.append(el("div", { className: "key" }, el("span", {}, el("small", { textContent: k.edition }), el("br"), el("code", { textContent: k.key })), el("button", { className: "btn", textContent: "Copy", onclick: (e) => copy(k.key, e.target) })));
-    box.append(el("div", { className: "btns" }, allBtn), el("p", { textContent: "In Mercury: Settings → Activation, then paste the key. Each key works on one PC." }));
+    box.append(el("div", { className: "btns" }, allBtn), el("p", { textContent: "Mercury keys: Settings → Activation, then paste the key. Final Edit keys: paste it when Final Edit asks. Each key works on one computer." }));
     if (await copy(all)) allBtn.textContent = "Copied to your clipboard";
   } else {
     box.append(el("p", { textContent: "Order " + s.code + " was cancelled. If you already paid, email main.doubleplay@gmail.com with the code." }));
