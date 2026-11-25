@@ -114,3 +114,5 @@ footer .mw img { width: 22px; height: 22px; object-fit: contain; }
 .ed th, .ed td { text-align: left; padding: 5px 6px; border-bottom: 1px solid rgba(255,255,255,.1); vertical-align: top; }
 .ed th { color: var(--faint); font-weight: 600; }
 .fine { font-size: 12px; color: var(--dim); }
+.beta { display: inline-block; vertical-align: middle; margin-left: 12px; padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .02em; color: #ffb27a; background: rgba(255,122,26,.16); border: 1px solid rgba(255,122,26,.5); }
+.hello .beta { margin: 0 0 0 10px; text-transform: none; letter-spacing: .02em; }
