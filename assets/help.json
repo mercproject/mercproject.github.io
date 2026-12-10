@@ -7,7 +7,7 @@
 {
 "t": "Buy a Mercury key",
 "k": "buy purchase price cost shop store key cash app payment order pro ultimate",
-"a": "Go to mercprojects.github.io/shop.html, add editions to the cart and check out. You get an order code. Send the exact amount to $RamonPascacio in Cash App with the code in the note. The keys appear on your order page once the payment is confirmed by hand (usually within a day) and are copied for you. Keep the order page's link: it's the only way back to your keys."
+"a": "Go to mercproject.github.io/shop.html, add editions to the cart and check out. You get an order code. Send the exact amount to $RamonPascacio in Cash App with the code in the note. The keys appear on your order page once the payment is confirmed by hand (usually within a day) and are copied for you. Keep the order page's link: it's the only way back to your keys."
 },
 {
 "t": "Prices of each edition",
@@ -157,7 +157,7 @@
 {
 "t": "Quicksilver",
 "k": "quicksilver browser web internet extensions",
-"a": "Quicksilver is Mercury's web browser, also on Windows, macOS, Linux, iPhone and Android. Links meant for another app (Roblox, mail, Steam) open in that app after you say yes. Downloads: mercprojects.github.io."
+"a": "Quicksilver is Mercury's web browser, also on Windows, macOS, Linux, iPhone and Android. Links meant for another app (Roblox, mail, Steam) open in that app after you say yes. Downloads: mercproject.github.io."
 },
 {
 "t": "Cinnabar",
@@ -187,7 +187,7 @@
 {
 "t": "iPhone and Android",
 "k": "iphone ipad android phone mobile ios apk ipa sideload",
-"a": "Quicksilver and Cinnabar have iPhone (.ipa) and Android (.apk) builds on mercprojects.github.io. An iPhone app is installed with a sideloading tool and your Apple ID; plugging the iPhone into Mercury works for that."
+"a": "Quicksilver and Cinnabar have iPhone (.ipa) and Android (.apk) builds on mercproject.github.io. An iPhone app is installed with a sideloading tool and your Apple ID; plugging the iPhone into Mercury works for that."
 },
 {
 "t": "Power, sleep and battery",
